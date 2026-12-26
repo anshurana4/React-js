@@ -1,0 +1,29 @@
+react - liberary(for particular features){
+    GSAP - for moving animation
+    LENIS - for smooth scrolling
+    REACT - for making UI
+}
+
+
+FrameWork(have inbuild features) - NextJS , Angular
+
+export {
+    named- variable ke aage export lagna or import krte time bracket lagna {}  
+    default - file se kch ek chij bhejna
+}
+
+
+//PROPS:-
+parent ke through child ko data behjte hai
+div - tab , classname - attribute,
+
+
+//HOOKS:-
+useState:- manage state(username change sarthak to harsh)
+useReducer:- manage complex golabal states
+useRef:-select dom element
+useEffect:-manage side stack (data lena bina kisi process ko effect kare)
+useMemo:- help in optimization 
+useCallback:-  help in optimization 
+useContext:-jo same rhyegi har page par like theme button
+

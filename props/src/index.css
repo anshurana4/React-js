@@ -1,0 +1,46 @@
+html,
+body {
+  height: 100%;
+  width: 100%;
+  
+ 
+}
+
+.parent{
+
+  height: 100%;
+  width: 100%;
+  
+  
+
+}
+
+
+.card{
+  height: 600px;
+  width: 300px;
+  background-color: white;
+  border-radius: 30px;
+  margin-top: 30px;
+   margin-left: 50px;
+   padding: 20px;
+}
+
+
+.card.top{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+}
+
+.top img{
+  border-radius: 200px;
+  height: 40px;
+}
+.top button{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+}
